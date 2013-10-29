@@ -9,6 +9,3 @@ Managing variation is an important problem in software engineering that takes di
 
 * References
   * [ToSC](http://web.engr.oregonstate.edu/~erwig/ToSC/index.html)
-
-* Members
-  * Participating members

@@ -2,6 +2,10 @@ Welcome to the Language Design wiki.
 
 The original Wiki is [here](https://secure.engr.oregonstate.edu/groups/lambda/).
 
+## Research
+
+* [Choice Calculus](Choice-Calculus)
+
 ## Members
 
 * [Dr.Martin Erwig](http://web.engr.oregonstate.edu/~erwig/) Professor, EECS, Oregon State University

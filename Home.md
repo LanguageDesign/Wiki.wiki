@@ -14,6 +14,12 @@ The original Wiki is [here](https://secure.engr.oregonstate.edu/groups/lambda/).
 * Graduate Students
   * [Wyatt Allen](http://web.engr.oregonstate.edu/~allenwy/)
 
+## Resources
+
+* [Conferences](wiki/Conferences)
+* [FAQ for new Students](wiki/New-Student-FAQ)
+* [Interesting Blogs](wiki/Interesting-Blogs)
+
 ## Schedule
 
 * [Google Calendar](https://www.google.com/calendar/embed?src=sqfqlom8ui401aqtlk22sgra2k%40group.calendar.google.com&ctz=America/Los_Angeles)

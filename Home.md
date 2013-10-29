@@ -19,6 +19,7 @@ The original Wiki is [here](https://secure.engr.oregonstate.edu/groups/lambda/).
 * [Conferences](wiki/Conferences)
 * [FAQ for new Students](wiki/New-Student-FAQ)
 * [Interesting Blogs](wiki/Interesting-Blogs)
+* [Git Help](wiki/Git-Help)
 
 ## Schedule
 

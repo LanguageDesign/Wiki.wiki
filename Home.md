@@ -1,3 +1,9 @@
 Welcome to the Language Design wiki.
 
 The original Wiki is [here](https://secure.engr.oregonstate.edu/groups/lambda/).
+
+## Members
+
+* [Dr.Martin Erwig](http://web.engr.oregonstate.edu/~erwig/) Professor, EECS, Oregon State University
+* Graduate Students
+  * [Wyatt Allen](http://web.engr.oregonstate.edu/~allenwy/)

@@ -7,3 +7,7 @@ The original Wiki is [here](https://secure.engr.oregonstate.edu/groups/lambda/).
 * [Dr.Martin Erwig](http://web.engr.oregonstate.edu/~erwig/) Professor, EECS, Oregon State University
 * Graduate Students
   * [Wyatt Allen](http://web.engr.oregonstate.edu/~allenwy/)
+
+## Schedule
+
+* [Google Calendar](https://www.google.com/calendar/embed?src=sqfqlom8ui401aqtlk22sgra2k%40group.calendar.google.com&ctz=America/Los_Angeles)

@@ -5,6 +5,8 @@ The original Wiki is [here](https://secure.engr.oregonstate.edu/groups/lambda/).
 ## Research
 
 * [Choice Calculus](wiki/Choice-Calculus)
+* [Explanation Oriented Programming](wiki/Explanation-Oriented-Programming)
+* [Adaptation Based Programming](wiki/Adaptation-Based-Programming)
 
 ## Members
 

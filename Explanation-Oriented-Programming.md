@@ -2,7 +2,7 @@ The goal of this project is to investigate the concept of explanation and to der
 
 * Papers
   * [Causal Reasoning with Neuron Diagrams](http://web.engr.oregonstate.edu/~erwig/papers/abstracts.html#VLHCC10a)
-  * [Visual Explanations of Probabilistic Reasoning (http://web.engr.oregonstate.edu/~erwig/papers/abstracts.html#VLHCC09b)
+  * [Visual Explanations of Probabilistic Reasoning](http://web.engr.oregonstate.edu/~erwig/papers/abstracts.html#VLHCC09b)
   * [A DSL for Explaining Probabilistic Reasoning](http://web.engr.oregonstate.edu/~erwig/papers/abstracts.html#DSL09b)
   * [A Visual Language for Representing and Explaining Strategies in Game Theory](http://web.engr.oregonstate.edu/~erwig/papers/abstracts.html#VLHCC08c)
 

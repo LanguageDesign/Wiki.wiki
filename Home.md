@@ -4,7 +4,7 @@ The original Wiki is [here](https://secure.engr.oregonstate.edu/groups/lambda/).
 
 ## Research
 
-* [Choice Calculus](Choice-Calculus)
+* [Choice Calculus](wiki/Choice-Calculus)
 
 ## Members
 

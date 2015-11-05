@@ -11,6 +11,6 @@
   * [cstheory.stackexchange](http://cstheory.stackexchange.com/)
   * [Existential Type](http://existentialtype.wordpress.com/)
   * [Haskell for maths](http://haskellformaths.blogspot.com/)
-  * [reddit.types](http://www.reddit.com/r/types/)
-  * [reddit.haskell](http://www.reddit.com/r/haskell/)
+  * [/r/types](http://www.reddit.com/r/types/)
+  * [/r/haskell](http://www.reddit.com/r/haskell/)
   * [A neighborhood of infinity](http://blog.sigfpe.com/)
